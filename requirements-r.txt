@@ -1,0 +1,8 @@
+# R packages required by src/policy_and_clustering.R
+# Install with:
+#   Rscript -e 'install.packages(c("tidyverse","factoextra","cluster","effectsize"))'
+
+tidyverse    # data wrangling + ggplot2
+factoextra   # clustering visualisation helpers
+cluster      # agnes() / silhouette()
+effectsize   # cohens_d()

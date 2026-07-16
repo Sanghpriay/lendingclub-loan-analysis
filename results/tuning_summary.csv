@@ -1,0 +1,6 @@
+Stage,Best Setting,Val AUC,Test AUC
+1 — Architecture,"[128, 64, 32]",0.6955,0.6984
+2 — Learning Rate,0.005,0.6959,0.6986
+3 — Batch Size,256,0.6959,0.6986
+4 — Dropout,0.3,0.6959,0.6986
+Final Model,"arch=[128, 64, 32] lr=0.005 batch=256 drop=0.3",0.6959,0.6986
